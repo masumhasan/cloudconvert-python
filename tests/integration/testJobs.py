@@ -15,6 +15,8 @@ import cloudconvert
 from cloudconvert.config import SANDBOX_API_KEY
 
 
+import utils.transport
+import utils.session
 class JobsTestCase(unittest.TestCase):
 
     def setUp(self):
